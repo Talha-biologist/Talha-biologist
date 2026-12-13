@@ -3,8 +3,10 @@
 **Biologist working at the bench and on the command line.**
 M.Sc. student in Biodiversity & Ecosystem Health at **Goethe University Frankfurt** · B.S. (Hons.) Biological Sciences, **UVAS Lahore** (CGPA 3.97/4.00).
 
+Currently taking **Evolutionary Genomics of Vertebrates** (Prof. Dr. Axel Janke) — vertebrate genome assembly/annotation from PacBio HiFi data and population-genomic analysis (FST, ROH, phylogenomics); presenting a seminar on a chromosome-level genome assembly & population-genomics paper.
+
 - 🧪 **Wet lab:** PCR, qPCR, Western blotting, cell culture, microbial and fungal culture, HPLC, GC-MS
-- 🧬 **Dry lab:** population genomics, phylogenomics, HMM-based gene searches, remote sensing
+- 🧬 **Dry lab:** population genomics, phylogenomics, HMM-based gene searches, remote sensing, vertebrate genome assembly/annotation
 - 💻 **Tools:** R, Bash (Linux), Python, VCFtools, HMMER, MAFFT, FastTree, BLAST, EDirect, QGIS
 - 🎯 **Open to:** HiWi / research assistant positions in molecular biology, genomics and ecology
 
