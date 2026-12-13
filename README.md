@@ -1,21 +1,23 @@
-# Bridging Wet-Lab Pathology and Computational Genomics
+# Hi, I'm Talha 👋
 
-## 👨‍💻 About Me
-I am an incoming M.Sc. researcher in the Biodiversity and Ecosystem Health program at Goethe University Frankfurt (Winter Semester 2026/2027). My expertise lies in translating complex biological questions into automated command-line analytical pipelines. Having built a strong wet-lab foundation in biological sciences (CGPA 3.98/4.00), I now focus on evolutionary genomics, phylogenomics, and statistical modeling using Linux environments.
+**Biologist working at the bench and on the command line.**
+M.Sc. student in Biodiversity & Ecosystem Health at **Goethe University Frankfurt** · B.S. (Hons.) Biological Sciences, **UVAS Lahore** (CGPA 3.97/4.00).
 
-*   **🔭 Current Focus:** Developing automated Hidden Markov Model (HMM) pipelines for novel resistance gene discovery.
-*   **🌱 Learning:** Advanced algorithmic bioinformatics, bash scripting, and reproducible pipeline architecture.
-*   **🎯 Open To:** Research Assistant (HiWi) positions in computational evolution, ecology, and biological data analysis.
+- 🧪 **Wet lab:** PCR, qPCR, Western blotting, cell culture, microbial and fungal culture, HPLC, GC-MS
+- 🧬 **Dry lab:** population genomics, phylogenomics, HMM-based gene searches, remote sensing
+- 💻 **Tools:** R, Bash (Linux), Python, VCFtools, HMMER, MAFFT, FastTree, BLAST, EDirect, QGIS
+- 🎯 **Open to:** HiWi / research assistant positions in molecular biology, genomics and ecology
 
-## 🛠️ Technical Arsenal
-*   **Core Stack:** Bash (Linux/Ubuntu), R, Python
-*   **Bioinformatics:** HMMER, MAFFT, FastTree, seqtk, EDirect, BLAST
-*   **Data Science:** RandomForest, ggplot2, raster, sf
+## 🔬 Projects
 
-## 🧬 Featured Research Projects
+| Project | Summary | Tools |
+| :-- | :-- | :-- |
+| [Aspergillus Cyp51A phylogenomics](https://github.com/Talha-biologist/aspergillus_hmm_project) | Automated pipeline that retrieves P450 sequences from NCBI, identifies 1,118 Cyp51A homologs with a custom HMM and builds a maximum-likelihood phylogeny | Bash, HMMER, seqtk, MAFFT, FastTree, R (ape) |
+| [Indus Valley *Aegilops tauschii* genomics](https://github.com/Talha-biologist/Indus-Valley-Genomics) | Population structure, F<sub>ST</sub>, private alleles and isolation by distance in Indus Valley vs. Caspian lineages of wheat's D-genome donor (GBS, 56,740 SNPs) | R (vcfR, adegenet, SNPRelate, vegan), VCFtools |
+| [Sentinel-2 nursery mapping](https://github.com/Talha-biologist/Sentinel2-Nursery-Mapping) | Random Forest land-cover classification and NDVI phenology of a forest nursery in Punjab, Pakistan | R (raster, sf, randomForest), QGIS |
 
-| Project | Description | Tech Stack |
-| :--- | :--- | :--- |
-| **[Aspergillus Phylogenomic Pipeline](https://github.com/Talha-biologist/aspergillus_hmm_project)** | Automated CLI pipeline discovering 1,118 Cyp51A resistance genes using custom HMM profiles and maximum-likelihood trees. | Bash, HMMER, FastTree, R (ape) |
-| **Indus Valley Genomics** | Population genomic analysis of *Aegilops tauschii* utilizing 56K SNPs to prove indigenous distinctness. | vcfR, adegenet, R |
-| **Nursery Mapping** | Satellite monitoring via Sentinel-2 employing Random Forest classification to track forest phenology. | RandomForest, raster, sf |
+## 🧫 Bachelor's thesis (wet lab)
+Antiaflatoxigenic activity of *Lawsonia inermis* (henna) leaf extracts against *Aspergillus flavus* in dairy feed (TMR): in vitro challenge assays, HPLC quantification of aflatoxins B1/G1 and GC-MS phytochemical profiling.
+
+## 📫 Contact
+ta357026@gmail.com
